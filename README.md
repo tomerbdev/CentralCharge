@@ -20,7 +20,7 @@ CentralCharge simulates an Electric Vehicle (EV) charging station controller. It
 
 ### Build & Run
 ```bash
-git clone [https://github.com/YOUR_USERNAME/CentralCharge.git](https://github.com/YOUR_USERNAME/CentralCharge.git)
+git clone [https://github.com/tomerbdev/CentralCharge.git](https://github.com/tomerbdev/CentralCharge.git)
 cd CentralCharge
 cmake -B build && cmake --build build
 ./build/CentralCharge
