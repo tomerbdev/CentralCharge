@@ -28,26 +28,6 @@ cmake -B build && cmake --build build
 
 ---
 
-## Example Session
-
-```text
-=== CentralCharge Management System ===
-[1] Display all cars          [8] Connect car to port
-[2] Add a new car             [9] Check car charging status
-...
-Select option: 8
-
-Enter License Plate: 42-881-09
-Select Preferred Tier (FAST / MID / SLOW): FAST
-✔ Vehicle [42-881-09] connected to Port #4 (FAST). Session started at 11:42:10.
-
-Select option: 9
-Enter License Plate: 42-881-09
-Status: CHARGING | Port: #4 (FAST) | Elapsed: 14 mins
-```
-
----
-
 ## Core Architecture & Features
 
 * **Dynamic Heap Scaling:** Fleet and port arrays automatically double (`2x`) at capacity and halve (`0.5x`) when utilization drops, keeping memory footprint proportional to active load without leaks.
