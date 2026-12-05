@@ -4,7 +4,6 @@
 
 ![C11](https://img.shields.io/badge/Standard-C11-blue?style=flat-square)
 ![Build](https://img.shields.io/badge/Build-CMake-064F8C?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 CentralCharge simulates an Electric Vehicle (EV) charging station controller. It pairs incoming vehicles with compatible charging tiers (`FAST`, `MID`, `SLOW`), tracks session durations using system timestamps, and manages fleet/port records in self-resizing sorted arrays.
 
